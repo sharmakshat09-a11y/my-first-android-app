@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "ज्ञान चौपड़",
+  "short_name": "ज्ञान चौपड़",
+  "description": "ज्ञान चौपड़ हिंदी बोर्ड गेम",
+  "lang": "hi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2f5a38",
+  "theme_color": "#24104b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
